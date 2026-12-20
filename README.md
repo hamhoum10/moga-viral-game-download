@@ -13,6 +13,8 @@ Made with Godot 4.5. This page is for downloading the game; the source code is n
 - **Upgrades in 4 rarities**, from Common to Legendary, with exact numbers so you can compare them
 - **Slow motion** that makes monsters crawl while you keep moving
 - **3 maps**, each with its own boss, monsters and dangers
+- **Bosses all the time**: small ones drop epic chests, big ones drop golden chests
+- **Hordes** that attack from two sides and keep growing
 - **3 modes**: Survival, Circle and Darkness
 - **Chests** with a spinning item reveal, golden monsters, magnets and nukes
 - **Co-op for up to 4 players**, online or on one screen, with revives
@@ -27,6 +29,8 @@ Made with Godot 4.5. This page is for downloading the game; the source code is n
 | ![The hero leaves blue shadows while time is slow](screenshots/9_slow_motion.png) | ![A legendary item from a chest](screenshots/9_chest_3.png) |
 | **Lava map: cool down in the water** | **Frozen map: warm up by a campfire** |
 | ![The lava map](screenshots/3_lava.png) | ![Golden monsters around a campfire](screenshots/9_cold.png) |
+| **Small and big bosses** | **A golden chest** |
+| ![Bosses with health bars, and the three kinds of chest](screenshots/9_bosses.png) | ![A golden chest about to burst open](screenshots/9_golden_1.png) |
 | **Darkness mode** | **Four players, reviving a friend** |
 | ![Only a small circle around the hero is lit](screenshots/9_dark.png) | ![Four-player co-op](screenshots/6_coop_revive.png) |
 
@@ -52,18 +56,21 @@ Gamepads work: pad 1 moves player 1, and so on, and A starts slow motion. It slo
 ## How a run goes
 
 1. **Survive and grow.** Monsters drop fruit (XP) and gold. Each level lets you choose one of three cards, and gold opens chests.
-2. **Handle the events.** Every 2 minutes something happens: a big monster, a swarm, a raid, a closing circle, a gold rush or sudden darkness.
-3. **Beat the boss.** The map's last boss arrives at 10:00. Beating it opens a portal.
-4. **Travel on.** On the next map the clock restarts, and you keep your level, abilities, items and gold.
+2. **Handle the events.** Every 2 minutes something happens: a small boss, a swarm, a raid, a closing circle, a gold rush or sudden darkness.
+3. **Hunt bosses for chests.** Small bosses start at 1:45 and keep coming about every 75 seconds. Big ones visit at 3:30 and 7:00, and every 2 and a half minutes if you stay after 10:00.
+4. **Beat the boss.** The map's last boss arrives at 10:00. Beating it opens a portal.
+5. **Travel on.** On the next map the clock restarts, and you keep your level, abilities, items and gold.
 
-From the second map on, the first 3 minutes are easy. At 3:00, 5:00 and every minute after, monsters are matched to your team's upgrades.
+From the second map on, monsters measure your power. At 3:00, 5:00 and every minute after, monsters are matched to your team's upgrades.
 
 **Good to know**
 
-- Every boss drops a free chest. Golden monsters drop a pile of gold.
+- A small boss drops an epic chest: always Epic or better. A big boss drops a golden chest: always Legendary. Golden monsters drop a pile of gold.
 - A magnet pulls in all gold and XP on the map. The rarer nuke blows up every monster, and bosses lose a quarter of their health.
 - Epic upgrades raise two stats, and Legendary ones three.
-- Lava heats you up until you stand in water, and the frozen map chills you until you stand by a campfire. A full bar hurts.
+- Lava heats you up until you stand in water. Cooling down from above 50% heat boils some of that water away: arrive at 80% and the pool gets 30% smaller. It slowly refills.
+- The frozen map chills you until you stand by a campfire. Above 50% cold you slow down, to half speed when the bar is full.
+- A full heat or cold bar hurts.
 - Stand on a fallen friend for 10 seconds to revive them.
 
 ## Heroes and monsters
@@ -92,5 +99,7 @@ The host's computer runs the game, so the run ends if the host leaves. Windows m
 ## Credits
 
 Art, sounds, music and fonts are from the Brackeys platformer pack (CC0): sprites by analogStudios_ and RottingPixels, sounds by Asbjørn Thirslund, music by Sofia Thirslund, fonts by Jayvee Enaguas. Details are in the text file inside the zip.
+
+Weapon, armor, potion, spell book and chest icons are from Free 16x16 Weapon RPG Icons and Free 16x16 Assorted RPG Icons by Kurt Gabriel Sotelo (https://merchant-shade.itch.io), both CC0.
 
 Soldier, Orc, Demon and Blood Monster are from the Tiny RPG Character Asset Packs 01 and 02 by Zerie (https://zerie.itch.io). Menu frames, bars and buttons are from Pixel UI pack 3 by BDragon1727 (https://bdragon1727.itch.io). Both may be used in games, but the art files may not be resold or shared on their own. BDragon1727 asks for a contribution of any amount if the game is commercial.
