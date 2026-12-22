@@ -10,6 +10,9 @@ Made with Godot 4.5. This page is for downloading the game; the source code is n
 
 - **5 heroes** with their own starting attack, strengths and weaknesses
 - **11 abilities** to combine, with fire, water and lightning that are strong or weak depending on the map
+- **11 weapon evolutions** to discover: a level 5 ability plus the right item becomes a super weapon
+- **Kill streaks** that fill a frenzy meter, and **cursed shrines** that trade a hard wave for an epic chest
+- **Talents, quests and an evolution book**, so every run leaves you with something
 - **Upgrades in 4 rarities**, from Common to Legendary, with exact numbers so you can compare them
 - **Slow motion** that makes monsters crawl while you keep moving
 - **3 maps**, each with its own boss, monsters and dangers
@@ -25,6 +28,10 @@ Made with Godot 4.5. This page is for downloading the game; the source code is n
 | Choose your hero | Pick an upgrade |
 | --- | --- |
 | ![Five heroes to choose from](screenshots/2_heroes.png) | ![Upgrade cards with rarities](screenshots/4_level_up_2.png) |
+| **Weapon evolutions** | **Frenzy and a cursed shrine** |
+| ![An evolution card on the level-up screen](screenshots/4_evolution_card.png) | ![Golden edges during a frenzy, and purple monsters around a shrine](screenshots/3_shrine_frenzy.png) |
+| **Great waves and flying axes** | **Quests** |
+| ![Two evolved weapons, Tsunami and Axe Cyclone](screenshots/3_evolved_axe_wave.png) | ![The list of quests with progress bars](screenshots/2_quests.png) |
 | **Slow motion** | **Opening a chest** |
 | ![The hero leaves blue shadows while time is slow](screenshots/9_slow_motion.png) | ![A legendary item from a chest](screenshots/9_chest_3.png) |
 | **Lava map: cool down in the water** | **Frozen map: warm up by a campfire** |
@@ -36,11 +43,11 @@ Made with Godot 4.5. This page is for downloading the game; the source code is n
 
 ## Download and play
 
-**[Download MogaViralGame.exe](https://github.com/hamhoum10/moga-viral-game-download/releases/latest/download/MogaViralGame.exe)** (Windows, about 94 MB), then double-click it. There is nothing to install.
+**[Download MogaViralGame.exe](https://github.com/hamhoum10/moga-viral-game-download/releases/latest/download/MogaViralGame.exe)** (Windows, about 98 MB), then double-click it. There is nothing to install.
 
 Windows may say "Windows protected your PC", because the game isn't signed. Click **More info**, then **Run anyway**.
 
-Sending it to friends? The [zip](https://github.com/hamhoum10/moga-viral-game-download/releases/latest/download/MogaViralGame-Windows.zip) is smaller (about 34 MB) and includes a short guide. All versions are on the [releases page](https://github.com/hamhoum10/moga-viral-game-download/releases/latest).
+Sending it to friends? The [zip](https://github.com/hamhoum10/moga-viral-game-download/releases/latest/download/MogaViralGame-Windows.zip) is smaller (about 37 MB) and includes a short guide. All versions are on the [releases page](https://github.com/hamhoum10/moga-viral-game-download/releases/latest).
 
 ## Controls
 
@@ -51,7 +58,7 @@ Sending it to friends? The [zip](https://github.com/hamhoum10/moga-viral-game-do
 | 3 | I J K L | O |
 | 4 | Numpad 8 4 5 6 | Numpad 0 |
 
-Gamepads work: pad 1 moves player 1, and so on, and A starts slow motion. It slows monsters and their shots to a crawl while heroes move as usual, then recharges for 10 seconds. Pick upgrades with the mouse or 1, 2, 3. Esc pauses.
+Gamepads work: pad 1 moves player 1, and so on, and A starts slow motion. It slows monsters and their shots to a crawl while heroes move as usual, then recharges for 10 seconds. Pick upgrades with the mouse or 1, 2, 3, and press R to draw new cards. Esc pauses.
 
 ## How a run goes
 
@@ -72,6 +79,31 @@ From the second map on, monsters measure your power. At 3:00, 5:00 and every min
 - The frozen map chills you until you stand by a campfire. Above 50% cold you slow down, to half speed when the bar is full.
 - A full heat or cold bar hurts.
 - Stand on a fallen friend for 10 seconds to revive them.
+
+## Evolutions
+
+Raise an ability to level 5 and get its item, from a chest or an upgrade card. The next level-up then offers the evolution as a golden card.
+
+| Ability | Item | Becomes |
+| --- | --- | --- |
+| Sword Slash | War Hammer | Whirlwind |
+| Longbow | Piercing Spear | Dragon Bow |
+| Fireball | Spell Book | Meteor Storm |
+| Boomerang Axe | Swift Rapier | Axe Cyclone |
+| Magic Bolt | Time Crystal | Star Swarm |
+| Orbiting Blades | Body Armor | Blade Fortress |
+| Knife Fan | Sharp Knife | Thousand Knives |
+| Flame Burst | Heart Potion | Supernova |
+| Tidal Wave | Swift Boots | Tsunami |
+| Frost Aura | Wide Lens | Blizzard |
+| Lightning | Hourglass | Thunder God |
+
+## Frenzy, shrines and progress
+
+- **Frenzy:** quick kills fill the meter at the top right. When it is full, everyone attacks 50% faster and runs faster for 8 seconds. Each frenzy needs more kills than the last. Every 50 kills in one streak also drop coins.
+- **Cursed shrines:** stand on one to call a wave of tougher, purple monsters. Beat them all for an epic chest. Each curse is bigger than the one before.
+- **Talents:** spend gold on small upgrades that last forever and help every hero.
+- **Quests:** 14 goals over all your runs. They pay gold, and some give cloaks, hats and trails that can't be bought.
 
 ## Heroes and monsters
 
@@ -101,5 +133,7 @@ The host's computer runs the game, so the run ends if the host leaves. Windows m
 Art, sounds, music and fonts are from the Brackeys platformer pack (CC0): sprites by analogStudios_ and RottingPixels, sounds by Asbjørn Thirslund, music by Sofia Thirslund, fonts by Jayvee Enaguas. Details are in the text file inside the zip.
 
 Weapon, armor, potion, spell book and chest icons are from Free 16x16 Weapon RPG Icons and Free 16x16 Assorted RPG Icons by Kurt Gabriel Sotelo (https://merchant-shade.itch.io), both CC0.
+
+The lava, frozen and boss music, and the sounds for hits, frenzies, curses, evolutions and quests, are by Juhani Junkala (CC0), from [5 Chiptunes (Action)](https://opengameart.org/content/5-chiptunes-action), [Boss Battle Music](https://opengameart.org/content/boss-battle-music) and [512 Sound Effects (8-bit style)](https://opengameart.org/content/512-sound-effects-8-bit-style).
 
 Soldier, Orc, Demon and Blood Monster are from the Tiny RPG Character Asset Packs 01 and 02 by Zerie (https://zerie.itch.io). Menu frames, bars and buttons are from Pixel UI pack 3 by BDragon1727 (https://bdragon1727.itch.io). Both may be used in games, but the art files may not be resold or shared on their own. BDragon1727 asks for a contribution of any amount if the game is commercial.
