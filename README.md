@@ -4,30 +4,35 @@ A survivors-style action game for 1 to 4 players, online or on one screen. Your 
 
 Made with Godot 4.5. This page is for downloading the game; the source code is not public.
 
-![The Frost Wyrm boss on the frozen map](screenshots/7_boss_frozen.png)
+![The devil sets the floor on fire around the healing circle](screenshots/20_devil_fight.png)
 
 ## Features
 
-- **5 heroes** with their own starting attack, strengths and weaknesses
-- **11 abilities** to combine, with fire, water and lightning that are strong or weak depending on the map
-- **11 weapon evolutions** to discover: a level 5 ability plus the right item becomes a super weapon
+- **6 heroes** with their own starting attack, strengths and weaknesses
+- **12 abilities** to combine, with fire, water and lightning that are strong or weak depending on the map
+- **12 weapon evolutions** to discover: a level 5 ability plus the right item becomes a super weapon
 - **Kill streaks** that fill a frenzy meter, and **cursed shrines** that trade a hard wave for an epic chest
 - **Talents, quests and an evolution book**, so every run leaves you with something
 - **Upgrades in 4 rarities**, from Common to Legendary, with exact numbers so you can compare them
 - **Slow motion** that makes monsters crawl while you keep moving
 - **3 maps**, each with its own boss, monsters and dangers
+- **A last fight against the devil** in an arena in the sky, with a story and an ending
 - **Bosses all the time**: small ones drop epic chests, big ones drop golden chests
 - **Hordes** that attack from two sides and keep growing
-- **3 modes**: Survival, Circle and Darkness
-- **Chests** with a spinning item reveal, golden monsters, magnets and nukes
+- **3 modes**: Survival, Circle and Darkness, and a harder one for those who beat the devil
+- **Monsters that keep you moving**: laser eyes, fireball wizards and slimes that split
+- **A minimap** with chests, shrines, bosses and the portal
+- **Chests** with a spinning item reveal, golden monsters, magnets and very rare nukes
 - **Co-op for up to 4 players**, online or on one screen, with revives
 - **A cosmetics shop** where the gold from your runs buys cloaks, hats and trails
 
 ## Screenshots
 
+![The main menu, with the devil in front of the moon](screenshots/17_menu_1.png)
+
 | Choose your hero | Pick an upgrade |
 | --- | --- |
-| ![Five heroes to choose from](screenshots/2_heroes.png) | ![Upgrade cards with rarities](screenshots/4_level_up_2.png) |
+| ![Six heroes to choose from](screenshots/2_heroes.png) | ![Upgrade cards with rarities](screenshots/4_level_up_2.png) |
 | **Weapon evolutions** | **Frenzy and a cursed shrine** |
 | ![An evolution card on the level-up screen](screenshots/4_evolution_card.png) | ![Golden edges during a frenzy, and purple monsters around a shrine](screenshots/3_shrine_frenzy.png) |
 | **Great waves and flying axes** | **Quests** |
@@ -40,14 +45,16 @@ Made with Godot 4.5. This page is for downloading the game; the source code is n
 | ![Bosses with health bars, and the three kinds of chest](screenshots/9_bosses.png) | ![A golden chest about to burst open](screenshots/9_golden_1.png) |
 | **Darkness mode** | **Four players, reviving a friend** |
 | ![Only a small circle around the hero is lit](screenshots/9_dark.png) | ![Four-player co-op](screenshots/6_coop_revive.png) |
+| **The story begins** | **The boss of the frozen map** |
+| ![An angel greets the hero](screenshots/15_opening_5_greeting.png) | ![The Frost Wyrm](screenshots/7_boss_frozen.png) |
 
 ## Download and play
 
-**[Download MogaViralGame.exe](https://github.com/hamhoum10/moga-viral-game-download/releases/latest/download/MogaViralGame.exe)** (Windows, about 98 MB), then double-click it. There is nothing to install.
+**[Download MogaViralGame-Windows.zip](https://github.com/hamhoum10/moga-viral-game-download/releases/latest/download/MogaViralGame-Windows.zip)** (Windows, about 53 MB). Unzip all of it, then open `MogaViralGame.exe`. Keep the files together in one folder: the game needs the `.dll` files next to it. There is nothing to install.
 
 Windows may say "Windows protected your PC", because the game isn't signed. Click **More info**, then **Run anyway**.
 
-Sending it to friends? The [zip](https://github.com/hamhoum10/moga-viral-game-download/releases/latest/download/MogaViralGame-Windows.zip) is smaller (about 37 MB) and includes a short guide. All versions are on the [releases page](https://github.com/hamhoum10/moga-viral-game-download/releases/latest).
+All versions are on the [releases page](https://github.com/hamhoum10/moga-viral-game-download/releases/latest).
 
 ## Controls
 
@@ -58,7 +65,7 @@ Sending it to friends? The [zip](https://github.com/hamhoum10/moga-viral-game-do
 | 3 | I J K L | O |
 | 4 | Numpad 8 4 5 6 | Numpad 0 |
 
-Gamepads work: pad 1 moves player 1, and so on, and A starts slow motion. It slows monsters and their shots to a crawl while heroes move as usual, then recharges for 10 seconds. Pick upgrades with the mouse or 1, 2, 3, and press R to draw new cards. Esc pauses.
+Gamepads work: pad 1 moves player 1, and so on, and A starts slow motion. It slows monsters and their shots to a crawl while heroes move as usual, and using the same button again stops it early. Then it pauses for 3 seconds and recharges faster and faster, 10 seconds in all after a full use. Pick upgrades with the mouse or 1, 2, 3, and press R to draw new cards. Esc pauses.
 
 ## How a run goes
 
@@ -67,13 +74,17 @@ Gamepads work: pad 1 moves player 1, and so on, and A starts slow motion. It slo
 3. **Hunt bosses for chests.** Small bosses start at 1:45 and keep coming about every 75 seconds. Big ones visit at 3:30 and 7:00, and every 2 and a half minutes if you stay after 10:00.
 4. **Beat the boss.** The map's last boss arrives at 10:00. Beating it opens a portal.
 5. **Travel on.** On the next map the clock restarts, and you keep your level, abilities, items and gold.
+6. **Beat the devil.** After the third map the portal leads to him. Stay behind him when he swings, inside the green circle when the floor burns, and behind a rock when he sends his wave. When he flies, defeat his army. When he is tired, attack.
 
-From the second map on, monsters measure your power. At 3:00, 5:00 and every minute after, monsters are matched to your team's upgrades.
+Monsters get faster every minute and harder to push away. They also measure your power: from 5:00 on the first map, and 3:00 on the others, they are matched to your team's upgrades.
 
 **Good to know**
 
 - A small boss drops an epic chest: always Epic or better. A big boss drops a golden chest: always Legendary. Golden monsters drop a pile of gold.
-- A magnet pulls in all gold and XP on the map. The rarer nuke blows up every monster, and bosses lose a quarter of their health.
+- Monsters with a green outline always drop a health potion. Health hardly comes back by itself, so go and get them.
+- Laser eyes show a thin line before they fire: step off it. Rocks stop the beam. Wizards mark a circle, and a fireball lands on it one second later.
+- After 1:30, slimes split in two. The Slime King splits three times.
+- A magnet pulls in all gold and XP on the map. The nuke, a legendary find, blows up every monster, and bosses lose a quarter of their health.
 - Epic upgrades raise two stats, and Legendary ones three.
 - Lava heats you up until you stand in water. Cooling down from above 50% heat boils some of that water away: arrive at 80% and the pool gets 30% smaller. It slowly refills.
 - The frozen map chills you until you stand by a campfire. Above 50% cold you slow down, to half speed when the bar is full.
@@ -97,17 +108,19 @@ Raise an ability to level 5 and get its item, from a chest or an upgrade card. T
 | Tidal Wave | Swift Boots | Tsunami |
 | Frost Aura | Wide Lens | Blizzard |
 | Lightning | Hourglass | Thunder God |
+| Combat Drone | Tech Chip | Drone Swarm |
 
 ## Frenzy, shrines and progress
 
 - **Frenzy:** quick kills fill the meter at the top right. When it is full, everyone attacks 50% faster and runs faster for 8 seconds. Each frenzy needs more kills than the last. Every 50 kills in one streak also drop coins.
 - **Cursed shrines:** stand on one to call a wave of tougher, purple monsters. Beat them all for an epic chest. Each curse is bigger than the one before.
+- **Gold:** you spend what you find on chests during the run. When it ends, a tenth of all the gold you found goes to the shop and talents.
 - **Talents:** spend gold on small upgrades that last forever and help every hero.
-- **Quests:** 14 goals over all your runs. They pay gold, and some give cloaks, hats and trails that can't be bought.
+- **Quests:** 15 goals over all your runs. They pay gold, and some give cloaks, hats and trails that can't be bought.
 
 ## Heroes and monsters
 
-All five heroes are free.
+All six heroes are free.
 
 | Hero | Role | Starts with | Strengths |
 | --- | --- | --- | --- |
@@ -116,6 +129,7 @@ All five heroes are free.
 | Wizard | Spells | Fireball (Lightning on lava) | Stronger, bigger spells |
 | Berserker | Rage | Boomerang Axe | More damage, attacks faster when hurt |
 | Shadow | Speed and luck | Orbiting Blades | Critical hits, slow motion recharges faster |
+| Engineer | Technology | Combat Drone | Drones hit harder with each Tech upgrade |
 
 Orcs (forest) swing axes, Demons (lava) wind up and lunge, and Blood Monsters (frozen) heal themselves when they bite. Get out of the way when they wind up. Later in a run they visit the other maps too, and a raid can bring a giant champion.
 
@@ -123,17 +137,21 @@ Orcs (forest) swing axes, Demons (lava) wind up and lunge, and Blood Monsters (f
 
 Everyone needs the same version of the game. One player picks **Play online with friends**, then **Host a game**, and shares a code. The others type it in and press Join.
 
-- **Same network code:** for friends on the same Wi-Fi. A shared VPN such as Tailscale gets its own code too, and works from anywhere.
-- **Internet code:** asks the router to open UDP port 24565 while you host. Not every router or provider allows it.
+- **Host a game** opens a room with a 6-letter code. It works over the internet, with nothing to set up and no account.
+- **Host on this Wi-Fi only** works without internet. Its 7-letter code is only for friends on the same network.
+
+Rooms use Epic Online Services, which connects players directly or through its relay servers.
 
 The host's computer runs the game, so the run ends if the host leaves. Windows may ask to allow the game through the firewall the first time you host.
 
 ## Credits
 
-Art, sounds, music and fonts are from the Brackeys platformer pack (CC0): sprites by analogStudios_ and RottingPixels, sounds by Asbjørn Thirslund, music by Sofia Thirslund, fonts by Jayvee Enaguas. Details are in the text file inside the zip.
+Art and fonts are from the Brackeys platformer pack (CC0): sprites by analogStudios_ and RottingPixels, fonts by Jayvee Enaguas. Details are in the text file inside the zip.
 
 Weapon, armor, potion, spell book and chest icons are from Free 16x16 Weapon RPG Icons and Free 16x16 Assorted RPG Icons by Kurt Gabriel Sotelo (https://merchant-shade.itch.io), both CC0.
 
-The lava, frozen and boss music, and the sounds for hits, frenzies, curses, evolutions and quests, are by Juhani Junkala (CC0), from [5 Chiptunes (Action)](https://opengameart.org/content/5-chiptunes-action), [Boss Battle Music](https://opengameart.org/content/boss-battle-music) and [512 Sound Effects (8-bit style)](https://opengameart.org/content/512-sound-effects-8-bit-style).
+All the music is by AlkaKrab (https://alkakrab.itch.io): Hidden Springs, Odin's Whisper, Throne of the Fjords, Shadowforge Convergence and Abyssal Tyrant. It may be used in games, also ones that are sold, but the songs may not be shared on their own, and open-source games need the author's permission first.
 
-Soldier, Orc, Demon and Blood Monster are from the Tiny RPG Character Asset Packs 01 and 02 by Zerie (https://zerie.itch.io). Menu frames, bars and buttons are from Pixel UI pack 3 by BDragon1727 (https://bdragon1727.itch.io). Both may be used in games, but the art files may not be resold or shared on their own. BDragon1727 asks for a contribution of any amount if the game is commercial.
+The sound effects are from the [400 Sounds Pack](https://ci.itch.io/400-sounds-pack) by Chequered Ink (CC0).
+
+Soldier, Orc, Demon and Blood Monster are from the Tiny RPG Character Asset Packs 01 and 02 by Zerie (https://zerie.itch.io). The cyborg hero and his drones are from Free 3 Cyberpunk Sprites and Free Drones Pack by CraftPix.net (https://craftpix.net), under their free licence (https://craftpix.net/file-licenses/). Menu frames, bars and buttons are from Pixel UI pack 3 by BDragon1727 (https://bdragon1727.itch.io). All of these may be used in games, but the art files may not be resold or shared on their own. BDragon1727 asks for a contribution of any amount if the game is commercial.
