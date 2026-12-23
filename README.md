@@ -65,7 +65,7 @@ All versions are on the [releases page](https://github.com/hamhoum10/moga-viral-
 | 3 | I J K L | O |
 | 4 | Numpad 8 4 5 6 | Numpad 0 |
 
-Gamepads work: pad 1 moves player 1, and so on, and A starts slow motion. It slows monsters and their shots to a crawl while heroes move as usual, and using the same button again stops it early. Then it pauses for 3 seconds and recharges faster and faster, 10 seconds in all after a full use. Pick upgrades with the mouse or 1, 2, 3, and press R to draw new cards. Esc pauses.
+Gamepads work: pad 1 moves player 1, and so on, and A starts slow motion. It slows monsters and their shots to a crawl while heroes move as usual, and using the same button again stops it early. Then it pauses for 3 seconds and recharges faster and faster, 10 seconds in all after a full use. Pick upgrades with the mouse or 1, 2, 3, and press R to draw new cards. Esc pauses. Volume sliders for sound and music are in the main menu and the pause menu, and the **Story** button plays the opening again.
 
 ## How a run goes
 
