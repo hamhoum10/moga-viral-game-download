@@ -2,7 +2,11 @@
 
 The Android version of [Moga Viral Game](https://github.com/hamhoum10/moga-viral-game-download), a survivors-style action game. Your hero attacks automatically: you move, dodge, pick upgrades and slow down time while hundreds of monsters close in.
 
-**This version is still being tested, and there is no download yet.** You can already [play the Windows version](https://github.com/hamhoum10/moga-viral-game-download/releases/latest).
+## Download
+
+**[Download MogaViralGame-Android-test.apk](https://github.com/hamhoum10/moga-viral-game-download/releases/download/android-1.4-test/MogaViralGame-Android-test.apk)** (Android 7 or newer, about 36 MB). Open this page on your phone, download the file and open it. Android will ask you to allow installing apps from your browser.
+
+**This is a test version**, so expect rough edges. There is also a [Windows version](https://github.com/hamhoum10/moga-viral-game-download/releases/latest).
 
 This page is about the phone version; the source code is not public.
 
@@ -29,7 +33,7 @@ The pictures are from the Windows version.
 ## What is different
 
 - **Playing together** works on the same Wi-Fi only. Room codes don't work on phones yet.
-- **Ads** are planned for the phone version only: a video you can choose to watch to revive once per run, and an ad after a run. The Windows version has no ads.
+- **Ads** are planned for the phone version only, and the test version shows a "TEST AD" screen in their place: a video you can choose to watch to revive once per run, and an ad after a run. The Windows version has no ads.
 
 ## Credits
 
